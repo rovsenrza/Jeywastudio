@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jeywa Studio — Лучшие бизнес-решения</title>
+    <meta name="description"
+        content="Jeywa Studio — премиальная веб-студия. Создаём лендинги, корпоративные сайты и интернет-магазины под ключ. 8 лет опыта, 187+ проектов." />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="author" content="Jeywa Studio" />
+    <meta name="theme-color" content="#050508" />
+    <meta name="format-detection" content="telephone=no" />
+    <link rel="canonical" href="https://jeywastudio.com/" />
+
+    <meta property="og:locale" content="ru_RU" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Jeywa Studio" />
+    <meta property="og:title" content="Jeywa Studio — Лучшие бизнес-решения" />
+    <meta property="og:description"
+        content="Премиальная веб-студия: лендинги, корпоративные сайты и интернет-магазины под ключ." />
+    <meta property="og:url" content="https://jeywastudio.com/" />
+    <meta property="og:image" content="https://jeywastudio.com/img/banner.png" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Jeywa Studio — Лучшие бизнес-решения" />
+    <meta name="twitter:description"
+        content="Премиальная веб-студия: лендинги, корпоративные сайты и интернет-магазины под ключ." />
+    <meta name="twitter:image" content="https://jeywastudio.com/img/banner.png" />
+    <link rel="icon" type="image/png" href="/img/favicon.png" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@800;900&family=Outfit:wght@300;400;500;600;700;800;900&family=Space+Mono:wght@400;700&display=swap"
+        rel="stylesheet" />
+
+    <!-- TailwindCSS CDN -->
+    <script src="/js/tailwind.config.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- GSAP + ScrollTrigger -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+    <!-- AOS -->
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+    <link rel="stylesheet" href="/css/style.css" />
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "Organization",
+            "name": "Jeywa Studio",
+            "url": "https://jeywastudio.com/",
+            "logo": "https://jeywastudio.com/img/logo.png",
+            "email": "jeyhun.rzayeev@gmail.com",
+            "contactPoint": [
+                {
+                    "@type": "ContactPoint",
+                    "telephone": "+994517963828",
+                    "contactType": "customer support",
+                    "availableLanguage": [
+                        "ru",
+                        "az"
+                    ]
+                }
+            ],
+            "sameAs": [
+                "https://t.me/jr_solutions",
+                "https://wa.me/994517963828"
+            ]
+        }
+    </script>
+</head>
+
+<body>
+
+    <!-- Scroll Progress -->
+    <div id="scroll-progress"></div>
+
+    <!-- Particle Canvas -->
+    <canvas id="particle-canvas"></canvas>
+
+    <header>
+        <!-- ===================== NAVIGATION ===================== -->
+        <nav id="navbar" class="nav-glass fixed top-0 left-0 right-0 z-50 transition-all duration-300" aria-label="Основная навигация">
+        <div class="max-w-[88rem] mx-auto px-6 py-4 flex items-center justify-between">
+            <a href="#" class="flex items-center gap-3 text-xl font-bold font-heading">
+                <img src="img/logo.png" alt="Jeywa Studio" class="h-8 w-auto" onerror="this.style.display='none'" />
+                
+            </a>
+            <div class="hidden md:flex items-center gap-8">
+                <a href="#services" class="nav-link text-sm text-white/60">Услуги</a>
+                <a href="#projects" class="nav-link text-sm text-white/60">Проекты</a>
+                <a href="#dashboard" class="nav-link text-sm text-white/60">Цифры</a>
+                <a href="#pricing" class="nav-link text-sm text-white/60">Тарифы</a>
+                <a href="#reviews" class="nav-link text-sm text-white/60">Отзывы</a>
+                <a href="#contact" class="btn-primary text-sm !py-2.5 !px-6">Обсудить проект</a>
+            </div>
+            <!-- Mobile menu button -->
+            <button id="mobile-toggle" class="md:hidden w-10 h-10 flex flex-col items-center justify-center gap-1.5">
+                <span class="block w-6 h-0.5 bg-white transition-all"></span>
+                <span class="block w-6 h-0.5 bg-white transition-all"></span>
+                <span class="block w-4 h-0.5 bg-white transition-all ml-auto"></span>
+            </button>
+        </div>
+        <!-- Mobile menu -->
+        <div id="mobile-menu" class="md:hidden overflow-hidden max-h-0 transition-all duration-500">
+            <div class="px-6 pb-6 flex flex-col gap-4">
+                <a href="#services" class="text-white/60 hover:text-accent transition-colors">Услуги</a>
+                <a href="#projects" class="text-white/60 hover:text-accent transition-colors">Проекты</a>
+                <a href="#dashboard" class="text-white/60 hover:text-accent transition-colors">Цифры</a>
+                <a href="#pricing" class="text-white/60 hover:text-accent transition-colors">Тарифы</a>
+                <a href="#reviews" class="text-white/60 hover:text-accent transition-colors">Отзывы</a>
+                <a href="#contact" class="btn-primary text-sm justify-center">Обсудить проект</a>
+            </div>
+        </div>
+        </nav>
+    </header>
+
+    <main id="main-content">
+
+    <!-- ===================== HERO ===================== -->
+    <section id="hero" class="relative min-h-screen flex items-center overflow-hidden">
+        <div class="hero-bg"></div>
+        <div class="hero-banner" id="hero-banner">
+            <img src="img/banner.png" alt="" id="hero-banner-image" />
+        </div>
+
+        <div class="relative z-10 max-w-[88rem] mx-auto px-6 pt-32 pb-20 w-full">
+            <div class="text-center">
+                <h1 class="hero-big-title" id="hero-title">
+                    <span class="hero-line">Лучшие</span>
+                    <span class="hero-line accent">бизнес-решения</span>
+                    <span class="hero-line">у нас</span>
+                </h1>
+            </div>
+
+            <!-- Hero live stats -->
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-4" id="hero-stats">
+                <div class="hero-stat-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="text-white/40 text-sm mb-1">Проекты</div>
+                    <div class="text-3xl font-bold font-heading"><span class="counter" data-target="187">0</span>+</div>
+                </div>
+                <div class="hero-stat-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="text-white/40 text-sm mb-1">Скорость запуска</div>
+                    <div class="text-3xl font-bold font-heading"><span class="counter" data-target="5">0</span> дн.
+                    </div>
+                </div>
+                <div class="hero-stat-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="text-white/40 text-sm mb-1">Конверсия</div>
+                    <div class="text-3xl font-bold font-heading">+<span class="counter" data-target="42">0</span>%</div>
+                </div>
+                <div class="hero-stat-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="text-white/40 text-sm mb-1">Рост продаж</div>
+                    <div class="text-3xl font-bold font-heading">×<span class="counter" data-target="3">0</span></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Scroll hint -->
+        <div
+            class="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 animate-float opacity-40">
+            <span class="text-xs font-mono tracking-widest">SCROLL</span>
+            <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M10 4v12m-4-4 4 4 4-4" />
+            </svg>
+        </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- ===================== SERVICES ===================== -->
+    <section id="services" class="relative py-24 lg:py-32">
+        <div class="max-w-[88rem] mx-auto px-6">
+            <div class="text-center mb-16">
+                <div class="section-label mx-auto mb-4" data-aos="fade-up">Услуги</div>
+                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-heading font-bold mb-4" data-aos="fade-up"
+                    data-aos-delay="100">
+                    Что мы <span class="text-accent">делаем</span>
+                </h2>
+                <p class="text-white/40 max-w-xl mx-auto" data-aos="fade-up" data-aos-delay="200">
+                    Полный спектр услуг для цифрового присутствия вашего бизнеса
+                </p>
+            </div>
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6" id="services-grid">
+                <!-- Filled by JS -->
+            </div>
+        </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- ===================== PORTFOLIO ===================== -->
+    <section id="projects" class="relative py-24 lg:py-32">
+        <div class="max-w-[88rem] mx-auto px-6">
+            <div class="text-center mb-16">
+                <div class="section-label mx-auto mb-4" data-aos="fade-up">Проекты</div>
+                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-heading font-bold mb-4" data-aos="fade-up"
+                    data-aos-delay="100">
+                    Наши <span class="text-accent">проекты</span>
+                </h2>
+                <p class="text-white/40 max-w-xl mx-auto" data-aos="fade-up" data-aos-delay="200">
+                    Нестандартная мозаика реальных работ
+                </p>
+            </div>
+            <div class="projects-mosaic" id="portfolio-grid">
+                <!-- Filled by JS -->
+            </div>
+        </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- ===================== DASHBOARD ===================== -->
+    <section id="dashboard" class="relative py-24 lg:py-32">
+        <div class="max-w-[88rem] mx-auto px-6">
+            <div class="text-center mb-16">
+                <div class="section-label mx-auto mb-4" data-aos="fade-up">Аналитика</div>
+                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-heading font-bold mb-4" data-aos="fade-up"
+                    data-aos-delay="100">
+                    Цифры и <span class="text-accent">эффективность</span>
+                </h2>
+                <p class="text-white/40 max-w-xl mx-auto" data-aos="fade-up" data-aos-delay="200">
+                    Ключевые метрики, подтверждающие качество нашей работы
+                </p>
+            </div>
+
+            <!-- KPI Cards -->
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4 mb-10" id="kpi-grid">
+                <!-- Filled by JS -->
+            </div>
+
+            <!-- Filter -->
+            <div class="flex justify-center gap-3 mb-8" data-aos="fade-up">
+                <button class="filter-btn active" data-period="weekly">Неделя</button>
+                <button class="filter-btn" data-period="monthly">Месяц</button>
+                <button class="filter-btn" data-period="yearly">Год</button>
+            </div>
+
+            <!-- Charts -->
+            <div class="grid lg:grid-cols-3 gap-6">
+                <div class="chart-container lg:col-span-2" data-aos="fade-up">
+                    <div class="flex items-center justify-between mb-4">
+                        <h3 class="text-lg font-semibold">Рост показателей</h3>
+                        <span class="text-sm text-white/30 font-mono" id="chart-period-label">Неделя</span>
+                    </div>
+                    <div style="position:relative;height:260px;">
+                        <canvas id="line-chart" style="background:transparent !important;"></canvas>
+                    </div>
+                </div>
+                <div class="flex flex-col gap-6">
+                    <div class="chart-container flex-1" data-aos="fade-up" data-aos-delay="100">
+                        <h3 class="text-sm font-semibold mb-3 text-white/60">Распределение услуг</h3>
+                        <div style="position:relative;height:180px;">
+                            <canvas id="donut-chart" style="background:transparent !important;"></canvas>
+                        </div>
+                    </div>
+                    <div class="chart-container flex-1" data-aos="fade-up" data-aos-delay="200">
+                        <h3 class="text-sm font-semibold mb-3 text-white/60">Заказы</h3>
+                        <div style="position:relative;height:140px;">
+                            <canvas id="bar-chart" style="background:transparent !important;"></canvas>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- ===================== PROCESS ===================== -->
+    <section id="process" class="relative py-24 lg:py-32">
+        <div class="max-w-[88rem] mx-auto px-6">
+            <div class="text-center mb-16">
+                <div class="section-label mx-auto mb-4" data-aos="fade-up">Процесс</div>
+                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-heading font-bold mb-4" data-aos="fade-up"
+                    data-aos-delay="100">
+                    Процесс <span class="text-accent">работы</span>
+                </h2>
+                <p class="text-white/40 max-w-xl mx-auto" data-aos="fade-up" data-aos-delay="200">
+                    От идеи до готового результата — 5 прозрачных этапов
+                </p>
+            </div>
+            <div class="relative" id="timeline-container">
+                <div class="timeline-line hidden md:block"></div>
+                <!-- Filled by JS -->
+            </div>
+        </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- ===================== PRICING ===================== -->
+    <section id="pricing" class="relative py-24 lg:py-32">
+        <div class="max-w-[88rem] mx-auto px-6">
+            <div class="text-center mb-16">
+                <div class="section-label mx-auto mb-4" data-aos="fade-up">Тарифы</div>
+                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-heading font-bold mb-4" data-aos="fade-up"
+                    data-aos-delay="100">
+                    Пакеты и <span class="text-accent">цены</span>
+                </h2>
+                <p class="text-white/40 max-w-xl mx-auto" data-aos="fade-up" data-aos-delay="200">
+                    Прозрачные условия. Фиксированная стоимость. Безлимит правок.
+                </p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-6 lg:gap-8" id="pricing-grid">
+                <!-- Filled by JS -->
+            </div>
+            <p class="text-center text-white/30 text-sm mt-8" data-aos="fade-up">
+                Источник цен:
+                <a href="https://kwork.ru/website-development/33045699/sozdanie-lendinga-s-nulya-sozdanie-sayta"
+                    target="_blank" class="text-accent hover:underline">kwork.ru</a>
+            </p>
+        </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- ===================== TRUST / REVIEWS ===================== -->
+    <section id="reviews" class="relative py-24 lg:py-32">
+        <div class="max-w-[88rem] mx-auto px-6">
+            <!-- Trust stats -->
+            <div class="text-center mb-16">
+                <div class="section-label mx-auto mb-4" data-aos="fade-up">Доверие</div>
+                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-heading font-bold mb-4" data-aos="fade-up"
+                    data-aos-delay="100">
+                    О <span class="text-accent">студии</span>
+                </h2>
+                <p class="text-white/40 max-w-2xl mx-auto mb-4" data-aos="fade-up" data-aos-delay="200"
+                    id="profile-bio"></p>
+                <p class="text-white/20 text-sm" data-aos="fade-up" data-aos-delay="250">
+                    Источник: <a href="https://kwork.ru/user/jr_solutions" target="_blank"
+                        class="text-accent hover:underline">kwork.ru/jr_solutions</a>
+                </p>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-20" id="trust-grid">
+                <!-- Filled by JS -->
+            </div>
+
+            <!-- Reviews -->
+            <div class="text-center mb-12">
+                <h3 class="text-2xl font-heading font-bold" data-aos="fade-up">Отзывы клиентов</h3>
+            </div>
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6" id="reviews-grid">
+                <!-- Filled by JS -->
+            </div>
+        </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- ===================== FAQ ===================== -->
+    <section id="faq" class="relative py-24 lg:py-32">
+        <div class="max-w-3xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <div class="section-label mx-auto mb-4" data-aos="fade-up">FAQ</div>
+                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-heading font-bold mb-4" data-aos="fade-up"
+                    data-aos-delay="100">
+                    Частые <span class="text-accent">вопросы</span>
+                </h2>
+            </div>
+            <div class="flex flex-col gap-4" id="faq-list">
+                <!-- Filled by JS -->
+            </div>
+        </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- ===================== CONTACT / CTA ===================== -->
+    <section id="contact" class="relative py-24 lg:py-32">
+        <div class="max-w-3xl mx-auto px-6">
+            <div class="text-center mb-12">
+                <div class="section-label mx-auto mb-4" data-aos="fade-up">Связаться</div>
+                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-heading font-bold mb-4" data-aos="fade-up"
+                    data-aos-delay="100">
+                    Обсудим ваш <span class="text-accent">проект?</span>
+                </h2>
+                <p class="text-white/40 max-w-xl mx-auto" data-aos="fade-up" data-aos-delay="200">
+                    Заполните форму, и мы свяжемся с вами в течение 2 часов
+                </p>
+            </div>
+
+            <form id="contact-form" class="glass-card p-8 sm:p-10" data-aos="fade-up" data-aos-delay="300">
+                <div class="grid sm:grid-cols-2 gap-5 mb-5">
+                    <div>
+                        <label class="block text-sm text-white/40 mb-2">Имя</label>
+                        <input type="text" class="form-input" placeholder="Ваше имя" required id="form-name" />
+                    </div>
+                    <div>
+                        <label class="block text-sm text-white/40 mb-2">Email</label>
+                        <input type="email" class="form-input" placeholder="email@example.com" required
+                            id="form-email" />
+                    </div>
+                </div>
+                <div class="mb-5">
+                    <label class="block text-sm text-white/40 mb-2">Тип проекта</label>
+                    <select class="form-input" id="form-type">
+                        <option value="" disabled selected>Выберите тип</option>
+                        <option value="landing">Лендинг</option>
+                        <option value="corporate">Корпоративный сайт</option>
+                        <option value="ecommerce">Интернет-магазин</option>
+                        <option value="redesign">Редизайн</option>
+                        <option value="other">Другое</option>
+                    </select>
+                </div>
+                <div class="mb-6">
+                    <label class="block text-sm text-white/40 mb-2">Сообщение</label>
+                    <textarea class="form-input" rows="4" placeholder="Расскажите о вашем проекте..."
+                        id="form-message"></textarea>
+                </div>
+                <button type="submit" class="btn-primary w-full justify-center text-lg">
+                    Отправить заявку
+                    <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 10h10m-4-4 4 4-4 4" />
+                    </svg>
+                </button>
+                <div id="form-success" class="hidden mt-4 text-center text-accent font-semibold">
+                    ✓ Заявка отправлена! Мы свяжемся с вами в ближайшее время.
+                </div>
+            </form>
+        </div>
+    </section>
+
+    </main>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="border-t border-white/5 py-10">
+        <div class="max-w-[88rem] mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div class="flex items-center gap-3">
+                <img src="img/logo.png" alt="Jeywa" class="h-6 w-auto" onerror="this.style.display='none'" />
+                <span class="font-heading font-bold">Jeywa<span class="text-accent">.</span></span>
+            </div>
+            <p class="text-white/30 text-sm text-center">© 2025 Jeywa Studio — Лучшие бизнес-решения</p>
+            <div class="flex flex-wrap items-center justify-center gap-4">
+                <a href="https://t.me/jr_solutions" target="_blank" rel="noopener noreferrer"
+                    class="text-white/30 hover:text-accent transition-colors text-sm">Telegram: @jr_solutions</a>
+                <a href="https://wa.me/994517963828" target="_blank" rel="noopener noreferrer"
+                    class="text-white/30 hover:text-accent transition-colors text-sm">WhatsApp: +994 51 796 38 28</a>
+                <a href="mailto:jeyhun.rzayeev@gmail.com"
+                    class="text-white/30 hover:text-accent transition-colors text-sm">Mail:
+                    jeyhun.rzayeev@gmail.com</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to top -->
+    <button id="back-to-top" aria-label="Наверх">
+        <svg width="20" height="20" fill="none" stroke="#f29f01" stroke-width="2">
+            <path d="M10 16V4m-4 4 4-4 4 4" />
+        </svg>
+    </button>
+
+    <!-- Scripts -->
+    <script src="/js/data.js"></script>
+    <script src="/js/app.js"></script>
+
+</body>
+
+</html>
